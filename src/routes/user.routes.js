@@ -4,10 +4,10 @@ import { upload } from "../middlewares/multer.middleware.js";
 const router = express.Router();
 router.route("/register").post(upload.fields(
   [{
-    name: "Avatar",
+    name: "avatar",
     maxCount: 1
   }, {
-    name: "Coverimage",
+    name: "coverImage",
     maxCount: 1
   }]
 ), registerUser);

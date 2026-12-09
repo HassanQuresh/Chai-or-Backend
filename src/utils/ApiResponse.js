@@ -1,5 +1,5 @@
 export class ApiResponse {
-  constructor(statuscode, data, message){
+  constructor(statuscode, data, message="success"){
     this.statusCode = statuscode
     this.data = data
     this.message = message
