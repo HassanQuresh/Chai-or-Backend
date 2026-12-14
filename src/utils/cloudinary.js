@@ -14,10 +14,10 @@ export const uploadOnCloudinary = async (localFilePath) => {
       resource_type: "auto"
     });
     // console.log("File has been uploaded successfully", response.url);
-    fs.unlink(localFilePath);
+    fs.unlinkSync(localFilePath);
     return response;
   } catch (error) {
-    fs.unlink(localFilePath);
+    fs.unlinkSync(localFilePath);
     return null;
   }
 };
